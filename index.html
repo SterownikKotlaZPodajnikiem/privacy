@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Polityka prywatności – SKZP - Sterownik Kotła</title>
+<style>
+  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; max-width: 46rem; margin: 2rem auto; padding: 0 1rem; line-height: 1.55; color: #1b1b1b; }
+  h1 { font-size: 1.6rem; } h2 { font-size: 1.15rem; margin-top: 1.8rem; }
+  .meta { color: #555; } hr { margin: 2.5rem 0; border: 0; border-top: 1px solid #ddd; }
+</style>
+</head>
+<body>
+<h1>Polityka prywatności aplikacji „SKZP - Sterownik Kotła”</h1>
+<p class="meta">Aplikacja: SKZP - Sterownik Kotła (Android: <code>pl.piec.skzp</code>, także Windows i iOS)<br>
+Obowiązuje od: 17 listopada 2026 r.</p>
+
+<h2>1. Najważniejsze w skrócie</h2>
+<ul>
+  <li>Aplikacja <strong>nie zbiera, nie sprzedaje i nie udostępnia</strong> żadnych danych osobowych twórcy aplikacji ani podmiotom trzecim.</li>
+  <li>Nie zawiera reklam, analityki, śledzenia, raportowania awarii do zewnętrznych usług ani kont użytkowników.</li>
+  <li>Twórca aplikacji nie prowadzi żadnego serwera, na który aplikacja wysyłałaby dane.</li>
+</ul>
+
+<h2>2. Dane przechowywane na urządzeniu</h2>
+<p>Dane, które wpisujesz w ustawieniach, czyli adres i port serwera sterownika, identyfikatory urządzeń i ich nazwy oraz PIN-y,
+zostają <strong>wyłącznie na Twoim urządzeniu</strong>. PIN-y są przechowywane w bezpiecznym magazynie systemu
+(np. Android Keystore, iOS Keychain). Odinstalowanie aplikacji albo wyczyszczenie jej danych usuwa je w całości.</p>
+
+<h2>3. Połączenia sieciowe</h2>
+<p>W trybie demonstracyjnym, który jest domyślnie włączony po instalacji, aplikacja nie nawiązuje żadnych połączeń sieciowych.
+Pokazuje wtedy wyłącznie dane syntetyczne.</p>
+<p>W trybie online aplikacja łączy się <strong>tylko z serwerem, którego adres sam wpiszesz</strong>. Przesyła do niego
+identyfikator urządzenia i PIN, żeby odczytać stan sterownika kotła, wykres dobowy albo zmienić ustawienia, które zatwierdzisz.
+Tego serwera nie prowadzi twórca aplikacji i twórca nie ma dostępu do przesyłanych danych. Za ich przetwarzanie po stronie serwera
+odpowiada jego operator, zwykle producent lub serwis sterownika. Protokół sterownika nie szyfruje transmisji.</p>
+
+<h2>4. Powiadomienia i praca w tle</h2>
+<p>Powiadomienia o alarmach kotła są tworzone lokalnie na urządzeniu. Aplikacja nie korzysta z usług wysyłania powiadomień push.
+Opcjonalny monitoring w tle (Android, Windows) jest domyślnie wyłączony. Po włączeniu co około 60 sekund odpytuje ten sam serwer
+co w trybie online.</p>
+
+<h2>5. Uprawnienia (Android)</h2>
+<ul>
+  <li>Internet i stan sieci: połączenie z serwerem wskazanym przez użytkownika.</li>
+  <li>Powiadomienia i wibracje: alarmy kotła i potwierdzenia zmian.</li>
+  <li>Usługa pierwszoplanowa: opcjonalny monitoring alarmów w tle, ze stałym powiadomieniem informującym o jego działaniu.</li>
+</ul>
+
+<h2>6. Dzieci</h2>
+<p>Aplikacja jest przeznaczona dla osób dorosłych obsługujących instalację grzewczą i nie jest kierowana do dzieci.</p>
+
+<h2>7. Zmiany i kontakt</h2>
+<p>O zmianach tej polityki informujemy, aktualizując tę stronę i datę na górze. Pytania można kierować na adres e-mail
+podany w karcie aplikacji w Google Play, w sekcji „Kontakt z deweloperem”.</p>
+
+<hr>
+
+<h1 lang="en">Privacy policy – “SKZP - Sterownik Kotła”</h1>
+<div lang="en">
+<p class="meta">Effective: 17 November 2026</p>
+<ul>
+  <li>The app does <strong>not collect, sell or share</strong> any personal data with the developer or third parties.
+    It has no ads, analytics, tracking, third-party crash reporting or user accounts. The developer runs no server that receives data from the app.</li>
+  <li>The server address and port, device IDs and names, and PINs you enter stay <strong>only on your device</strong>.
+    PINs are kept in the system's secure storage. Uninstalling the app or clearing its data removes them.</li>
+  <li>Demo mode, which is on by default, makes no network connections. In online mode the app connects <strong>only to the server you enter</strong>
+    and sends the device ID and PIN to read or change your boiler controller. The developer does not operate that server and cannot access the data.
+    The controller protocol is not encrypted.</li>
+  <li>Alarm notifications are generated locally; optional background monitoring is off by default.</li>
+  <li>The app is intended for adults and is not directed at children.</li>
+  <li>Contact: the e-mail address shown under “Developer contact” on the app's Google Play page.</li>
+</ul>
+</div>
+</body>
+</html>
